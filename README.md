@@ -1,19 +1,17 @@
 # Hello there 👋
-### I'm a passionate software developer from Peru
-
-Developer who likes to make apps with Flutter and the MERN stack
+### I'm a Fullstack Developer from Peru
 
 🔭 I’m based on Lima, Peru
 
-🌱 I’m currently learning NestJs, GraphQL, Docker, Kubernetes and Riverpod
+🌱 I’m currently learning Deep Learning and Computer Vision
 
-⚡ I'm currently working on a gym app (local version finished in 2 weeks)
+⚡ I'm currently working on a Optimizer for Boxing Videos System
 
 👨‍💻 All of my projects are available at https://pieropr2k.github.io/myPortfolio/
 
 ⚡ My Codesignal profile: https://app.codesignal.com/profile/pieropr2000
 
-💬 Ask me about React, Flutter and Numpy
+💬 Ask me about MERN Stack and Deep Learning
 
 📫 My Social Media:
 ---
